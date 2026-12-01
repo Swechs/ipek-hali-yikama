@@ -10,10 +10,13 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AtabeyHaliYikamaRouteImport } from './routes/atabey-hali-yikama'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CerezPolitikasiRouteImport } from './routes/cerez-politikasi'
+import { Route as EgirdirHaliYikamaRouteImport } from './routes/egirdir-hali-yikama'
 import { Route as HakkimizdaRouteImport } from './routes/hakkimizda'
 import { Route as HaliYikamaRouteImport } from './routes/hali-yikama'
+import { Route as HaliYikamaFiyatlariRouteImport } from './routes/hali-yikama-fiyatlari'
 import { Route as HizmetBolgeleriRouteImport } from './routes/hizmet-bolgeleri'
 import { Route as IletisimRouteImport } from './routes/iletisim'
 import { Route as KoltukYikamaRouteImport } from './routes/koltuk-yikama'
@@ -23,10 +26,18 @@ import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SssRouteImport } from './routes/sss'
 import { Route as YorganBattaniyeYikamaRouteImport } from './routes/yorgan-battaniye-yikama'
+import { Route as BlogEvdeMiFabrikadaMiHaliYikamaRouteImport } from './routes/blog_.evde-mi-fabrikada-mi-hali-yikama'
+import { Route as BlogHaliNeSikliklaYikanmaliRouteImport } from './routes/blog_.hali-ne-siklikla-yikanmali'
+import { Route as BlogHalidaLekeOlursaNeYapmaliRouteImport } from './routes/blog_.halida-leke-olursa-ne-yapmali'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AtabeyHaliYikamaRoute = AtabeyHaliYikamaRouteImport.update({
+  id: '/atabey-hali-yikama',
+  path: '/atabey-hali-yikama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -39,6 +50,11 @@ const CerezPolitikasiRoute = CerezPolitikasiRouteImport.update({
   path: '/cerez-politikasi',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EgirdirHaliYikamaRoute = EgirdirHaliYikamaRouteImport.update({
+  id: '/egirdir-hali-yikama',
+  path: '/egirdir-hali-yikama',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HakkimizdaRoute = HakkimizdaRouteImport.update({
   id: '/hakkimizda',
   path: '/hakkimizda',
@@ -47,6 +63,11 @@ const HakkimizdaRoute = HakkimizdaRouteImport.update({
 const HaliYikamaRoute = HaliYikamaRouteImport.update({
   id: '/hali-yikama',
   path: '/hali-yikama',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HaliYikamaFiyatlariRoute = HaliYikamaFiyatlariRouteImport.update({
+  id: '/hali-yikama-fiyatlari',
+  path: '/hali-yikama-fiyatlari',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HizmetBolgeleriRoute = HizmetBolgeleriRouteImport.update({
@@ -94,13 +115,34 @@ const YorganBattaniyeYikamaRoute = YorganBattaniyeYikamaRouteImport.update({
   path: '/yorgan-battaniye-yikama',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogEvdeMiFabrikadaMiHaliYikamaRoute =
+  BlogEvdeMiFabrikadaMiHaliYikamaRouteImport.update({
+    id: '/blog_/evde-mi-fabrikada-mi-hali-yikama',
+    path: '/blog/evde-mi-fabrikada-mi-hali-yikama',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogHaliNeSikliklaYikanmaliRoute =
+  BlogHaliNeSikliklaYikanmaliRouteImport.update({
+    id: '/blog_/hali-ne-siklikla-yikanmali',
+    path: '/blog/hali-ne-siklikla-yikanmali',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogHalidaLekeOlursaNeYapmaliRoute =
+  BlogHalidaLekeOlursaNeYapmaliRouteImport.update({
+    id: '/blog_/halida-leke-olursa-ne-yapmali',
+    path: '/blog/halida-leke-olursa-ne-yapmali',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/atabey-hali-yikama': typeof AtabeyHaliYikamaRoute
   '/blog': typeof BlogRoute
   '/cerez-politikasi': typeof CerezPolitikasiRoute
+  '/egirdir-hali-yikama': typeof EgirdirHaliYikamaRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/hali-yikama': typeof HaliYikamaRoute
+  '/hali-yikama-fiyatlari': typeof HaliYikamaFiyatlariRoute
   '/hizmet-bolgeleri': typeof HizmetBolgeleriRoute
   '/iletisim': typeof IletisimRoute
   '/koltuk-yikama': typeof KoltukYikamaRoute
@@ -110,13 +152,19 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sss': typeof SssRoute
   '/yorgan-battaniye-yikama': typeof YorganBattaniyeYikamaRoute
+  '/blog/evde-mi-fabrikada-mi-hali-yikama': typeof BlogEvdeMiFabrikadaMiHaliYikamaRoute
+  '/blog/hali-ne-siklikla-yikanmali': typeof BlogHaliNeSikliklaYikanmaliRoute
+  '/blog/halida-leke-olursa-ne-yapmali': typeof BlogHalidaLekeOlursaNeYapmaliRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/atabey-hali-yikama': typeof AtabeyHaliYikamaRoute
   '/blog': typeof BlogRoute
   '/cerez-politikasi': typeof CerezPolitikasiRoute
+  '/egirdir-hali-yikama': typeof EgirdirHaliYikamaRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/hali-yikama': typeof HaliYikamaRoute
+  '/hali-yikama-fiyatlari': typeof HaliYikamaFiyatlariRoute
   '/hizmet-bolgeleri': typeof HizmetBolgeleriRoute
   '/iletisim': typeof IletisimRoute
   '/koltuk-yikama': typeof KoltukYikamaRoute
@@ -126,14 +174,20 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sss': typeof SssRoute
   '/yorgan-battaniye-yikama': typeof YorganBattaniyeYikamaRoute
+  '/blog/evde-mi-fabrikada-mi-hali-yikama': typeof BlogEvdeMiFabrikadaMiHaliYikamaRoute
+  '/blog/hali-ne-siklikla-yikanmali': typeof BlogHaliNeSikliklaYikanmaliRoute
+  '/blog/halida-leke-olursa-ne-yapmali': typeof BlogHalidaLekeOlursaNeYapmaliRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/atabey-hali-yikama': typeof AtabeyHaliYikamaRoute
   '/blog': typeof BlogRoute
   '/cerez-politikasi': typeof CerezPolitikasiRoute
+  '/egirdir-hali-yikama': typeof EgirdirHaliYikamaRoute
   '/hakkimizda': typeof HakkimizdaRoute
   '/hali-yikama': typeof HaliYikamaRoute
+  '/hali-yikama-fiyatlari': typeof HaliYikamaFiyatlariRoute
   '/hizmet-bolgeleri': typeof HizmetBolgeleriRoute
   '/iletisim': typeof IletisimRoute
   '/koltuk-yikama': typeof KoltukYikamaRoute
@@ -143,15 +197,21 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sss': typeof SssRoute
   '/yorgan-battaniye-yikama': typeof YorganBattaniyeYikamaRoute
+  '/blog_/evde-mi-fabrikada-mi-hali-yikama': typeof BlogEvdeMiFabrikadaMiHaliYikamaRoute
+  '/blog_/hali-ne-siklikla-yikanmali': typeof BlogHaliNeSikliklaYikanmaliRoute
+  '/blog_/halida-leke-olursa-ne-yapmali': typeof BlogHalidaLekeOlursaNeYapmaliRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/atabey-hali-yikama'
     | '/blog'
     | '/cerez-politikasi'
+    | '/egirdir-hali-yikama'
     | '/hakkimizda'
     | '/hali-yikama'
+    | '/hali-yikama-fiyatlari'
     | '/hizmet-bolgeleri'
     | '/iletisim'
     | '/koltuk-yikama'
@@ -161,13 +221,19 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sss'
     | '/yorgan-battaniye-yikama'
+    | '/blog/evde-mi-fabrikada-mi-hali-yikama'
+    | '/blog/hali-ne-siklikla-yikanmali'
+    | '/blog/halida-leke-olursa-ne-yapmali'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/atabey-hali-yikama'
     | '/blog'
     | '/cerez-politikasi'
+    | '/egirdir-hali-yikama'
     | '/hakkimizda'
     | '/hali-yikama'
+    | '/hali-yikama-fiyatlari'
     | '/hizmet-bolgeleri'
     | '/iletisim'
     | '/koltuk-yikama'
@@ -177,13 +243,19 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sss'
     | '/yorgan-battaniye-yikama'
+    | '/blog/evde-mi-fabrikada-mi-hali-yikama'
+    | '/blog/hali-ne-siklikla-yikanmali'
+    | '/blog/halida-leke-olursa-ne-yapmali'
   id:
     | '__root__'
     | '/'
+    | '/atabey-hali-yikama'
     | '/blog'
     | '/cerez-politikasi'
+    | '/egirdir-hali-yikama'
     | '/hakkimizda'
     | '/hali-yikama'
+    | '/hali-yikama-fiyatlari'
     | '/hizmet-bolgeleri'
     | '/iletisim'
     | '/koltuk-yikama'
@@ -193,14 +265,20 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sss'
     | '/yorgan-battaniye-yikama'
+    | '/blog_/evde-mi-fabrikada-mi-hali-yikama'
+    | '/blog_/hali-ne-siklikla-yikanmali'
+    | '/blog_/halida-leke-olursa-ne-yapmali'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AtabeyHaliYikamaRoute: typeof AtabeyHaliYikamaRoute
   BlogRoute: typeof BlogRoute
   CerezPolitikasiRoute: typeof CerezPolitikasiRoute
+  EgirdirHaliYikamaRoute: typeof EgirdirHaliYikamaRoute
   HakkimizdaRoute: typeof HakkimizdaRoute
   HaliYikamaRoute: typeof HaliYikamaRoute
+  HaliYikamaFiyatlariRoute: typeof HaliYikamaFiyatlariRoute
   HizmetBolgeleriRoute: typeof HizmetBolgeleriRoute
   IletisimRoute: typeof IletisimRoute
   KoltukYikamaRoute: typeof KoltukYikamaRoute
@@ -210,6 +288,9 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SssRoute: typeof SssRoute
   YorganBattaniyeYikamaRoute: typeof YorganBattaniyeYikamaRoute
+  BlogEvdeMiFabrikadaMiHaliYikamaRoute: typeof BlogEvdeMiFabrikadaMiHaliYikamaRoute
+  BlogHaliNeSikliklaYikanmaliRoute: typeof BlogHaliNeSikliklaYikanmaliRoute
+  BlogHalidaLekeOlursaNeYapmaliRoute: typeof BlogHalidaLekeOlursaNeYapmaliRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -219,6 +300,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/atabey-hali-yikama': {
+      id: '/atabey-hali-yikama'
+      path: '/atabey-hali-yikama'
+      fullPath: '/atabey-hali-yikama'
+      preLoaderRoute: typeof AtabeyHaliYikamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -235,6 +323,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CerezPolitikasiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/egirdir-hali-yikama': {
+      id: '/egirdir-hali-yikama'
+      path: '/egirdir-hali-yikama'
+      fullPath: '/egirdir-hali-yikama'
+      preLoaderRoute: typeof EgirdirHaliYikamaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/hakkimizda': {
       id: '/hakkimizda'
       path: '/hakkimizda'
@@ -247,6 +342,13 @@ declare module '@tanstack/react-router' {
       path: '/hali-yikama'
       fullPath: '/hali-yikama'
       preLoaderRoute: typeof HaliYikamaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hali-yikama-fiyatlari': {
+      id: '/hali-yikama-fiyatlari'
+      path: '/hali-yikama-fiyatlari'
+      fullPath: '/hali-yikama-fiyatlari'
+      preLoaderRoute: typeof HaliYikamaFiyatlariRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/hizmet-bolgeleri': {
@@ -312,15 +414,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof YorganBattaniyeYikamaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog_/evde-mi-fabrikada-mi-hali-yikama': {
+      id: '/blog_/evde-mi-fabrikada-mi-hali-yikama'
+      path: '/blog/evde-mi-fabrikada-mi-hali-yikama'
+      fullPath: '/blog/evde-mi-fabrikada-mi-hali-yikama'
+      preLoaderRoute: typeof BlogEvdeMiFabrikadaMiHaliYikamaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/hali-ne-siklikla-yikanmali': {
+      id: '/blog_/hali-ne-siklikla-yikanmali'
+      path: '/blog/hali-ne-siklikla-yikanmali'
+      fullPath: '/blog/hali-ne-siklikla-yikanmali'
+      preLoaderRoute: typeof BlogHaliNeSikliklaYikanmaliRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/halida-leke-olursa-ne-yapmali': {
+      id: '/blog_/halida-leke-olursa-ne-yapmali'
+      path: '/blog/halida-leke-olursa-ne-yapmali'
+      fullPath: '/blog/halida-leke-olursa-ne-yapmali'
+      preLoaderRoute: typeof BlogHalidaLekeOlursaNeYapmaliRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AtabeyHaliYikamaRoute: AtabeyHaliYikamaRoute,
   BlogRoute: BlogRoute,
   CerezPolitikasiRoute: CerezPolitikasiRoute,
+  EgirdirHaliYikamaRoute: EgirdirHaliYikamaRoute,
   HakkimizdaRoute: HakkimizdaRoute,
   HaliYikamaRoute: HaliYikamaRoute,
+  HaliYikamaFiyatlariRoute: HaliYikamaFiyatlariRoute,
   HizmetBolgeleriRoute: HizmetBolgeleriRoute,
   IletisimRoute: IletisimRoute,
   KoltukYikamaRoute: KoltukYikamaRoute,
@@ -330,6 +456,9 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SssRoute: SssRoute,
   YorganBattaniyeYikamaRoute: YorganBattaniyeYikamaRoute,
+  BlogEvdeMiFabrikadaMiHaliYikamaRoute: BlogEvdeMiFabrikadaMiHaliYikamaRoute,
+  BlogHaliNeSikliklaYikanmaliRoute: BlogHaliNeSikliklaYikanmaliRoute,
+  BlogHalidaLekeOlursaNeYapmaliRoute: BlogHalidaLekeOlursaNeYapmaliRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

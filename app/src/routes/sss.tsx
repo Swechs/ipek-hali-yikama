@@ -18,6 +18,14 @@ const serviceFaqs: [string, string][] = [
   ['Isparta’da halı yıkama firması seçerken nelere bakılmalı?', 'Halıların firmanın kendi tesisinde mi yıkandığına, hangi makine ve yöntemin kullanıldığına, m² fiyatının açıkça yazılıp yazılmadığına, alım ve teslimatın ücretli olup olmadığına, teslim süresine ve Google yorumlarına bakmanızı öneririz. İpek Halı Yıkama’da halılar Sav Kasabası’ndaki kendi fabrikamızda çırpılır, 25 fırçalı otomatik makinede sıcak suyla yıkanır, 3 bar basınçla durulanır ve kapalı odalarda kurutulur. Halı yıkama ücreti 130 TL/m² olarak açıkça belirtilir, hizmet bölgelerinde alım ve teslimat ücretsizdir ve halılar genellikle 2 günde teslim edilir. Müşteri yorumlarını Google İşletme Profilimizde inceleyebilirsiniz.'],
 ]
 
+const orderFaqs: [string, string][] = [
+  ['Hafta sonu açık mısınız?', 'Evet. Haftanın 7 günü 08.00–21.00 arası açığız.'],
+  ['Halımı fabrikaya kendim getirebilir miyim?', 'Evet. Fabrikamız Sav Kasabası, Fatih Mahallesi, 528 Sokak No:5, Merkez / Isparta adresindedir. Gelmeden önce arayın.'],
+  ['Siparişi nasıl veririm?', 'Telefonla arayın ya da WhatsApp’tan halı sayısını, yaklaşık ölçüsünü ve adresinizi gönderin.'],
+  ['Halının m²’si nasıl hesaplanır?', 'Halının eni ve boyu metre cinsinden çarpılır. Örneğin 2 × 3 m halı 6 m²’dir.'],
+  ['Kışın halı yıkatılır mı?', 'Evet. Halılar kapalı kurutma odalarında kurutulur, teslim genellikle 2 gün sürer.'],
+]
+
 const priceFaqs: [string, string][] = [
   ['Halı yıkama m² fiyatı ne kadar?', 'Halı yıkama ücreti 130 TL/m²’dir.'],
   ['Minimum halı yıkama ücreti nedir?', '6 m² ve altındaki siparişlerde minimum ücret 780 TL’dir.'],
@@ -30,7 +38,7 @@ const priceFaqs: [string, string][] = [
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: [...serviceFaqs, ...priceFaqs].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
+  mainEntity: [...serviceFaqs, ...orderFaqs, ...priceFaqs].map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
 }
 
 function Page() {
@@ -41,9 +49,13 @@ function Page() {
       <SectionHead eyebrow="HİZMETLER" title="Yıkama ve hizmetlerimiz." copy="Halı yıkama sistemimizin ayrıntıları için 7 aşamalı sistem sayfamıza bakabilirsiniz." />
       <div><FaqRows items={serviceFaqs} /><a className="button button-quiet" href="/nasil-yikanir" style={{ marginTop: 22 }}>7 aşamalı yıkama sistemi ↗</a></div>
     </div></section>
+    <section className="section"><div className="container faq-layout">
+      <SectionHead eyebrow="SİPARİŞ" title="Sipariş ve çalışma saatleri." />
+      <FaqRows items={orderFaqs} />
+    </div></section>
     <section className="section section-paper"><div className="container faq-layout">
-      <SectionHead eyebrow="FİYAT VE SERVİS" title="Fiyat ve servis bölgeleri." />
-      <div><FaqRows items={priceFaqs} /><PaymentNote /></div>
+      <SectionHead eyebrow="FİYAT VE SERVİS" title="Fiyat ve servis bölgeleri." copy="Ölçüye göre örnek tutarlar için halı yıkama fiyatları sayfamıza bakabilirsiniz." />
+      <div><FaqRows items={priceFaqs} /><a className="button button-quiet" href="/hali-yikama-fiyatlari" style={{ marginTop: 22 }}>Halı yıkama fiyatları ↗</a><PaymentNote /></div>
     </div></section>
     <RelatedServices current="/sss" />
     <ContactBand title="Cevabını bulamadınız mı?" />

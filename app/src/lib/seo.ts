@@ -69,6 +69,44 @@ export const PAGES = {
     "description": "İpek Halı Yıkama’da halılar nasıl yıkanır, kaç günde teslim edilir, yerinde koltuk yıkama, stor perde, yorgan ve kredi kartıyla ödeme hakkında sorular.",
     "breadcrumb": "Sık sorulan sorular"
   },
+  "/hali-yikama-fiyatlari": {
+    "title": "Isparta Halı Yıkama Fiyatları 2026 | 130 TL/m² – İpek Halı Yıkama",
+    "description": "İpek Halı Yıkama 2026 halı yıkama ücreti 130 TL/m², minimum 780 TL. Halı ölçüsüne göre fiyat tablosu, örnek sipariş ve m² hesaplama. Alım ve teslimat ücretsiz.",
+    "breadcrumb": "Halı yıkama fiyatları"
+  },
+  "/egirdir-hali-yikama": {
+    "title": "Eğirdir Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek Halı Yıkama",
+    "description": "Eğirdir'e Salı ve Cuma günleri halı servisi. Halılar adresinizden ücretsiz alınır, Sav'daki fabrikada 7 aşamada yıkanır. 130 TL/m², minimum 780 TL.",
+    "breadcrumb": "Eğirdir halı yıkama",
+    "parent": "/hizmet-bolgeleri"
+  },
+  "/atabey-hali-yikama": {
+    "title": "Atabey Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek Halı Yıkama",
+    "description": "Atabey ve İslamköy için Salı ve Cuma halı servisi. Ücretsiz alım ve teslimat, 25 fırçalı sistemde sıcak suyla yıkama. Halı yıkama 130 TL/m².",
+    "breadcrumb": "Atabey halı yıkama",
+    "parent": "/hizmet-bolgeleri"
+  },
+  "/blog/hali-ne-siklikla-yikanmali": {
+    "title": "Halı Ne Sıklıkla Yıkatılmalı? | İpek Halı Yıkama Isparta",
+    "description": "Halılar çoğu evde yılda bir kez yıkatılır; çocuk, evcil hayvan veya alerji varsa yılda iki kez önerilir. Yıkama zamanının geldiğini gösteren işaretler.",
+    "breadcrumb": "Halı ne sıklıkla yıkatılmalı?",
+    "parent": "/blog",
+    "published": "2026-12-02T09:00:00+03:00"
+  },
+  "/blog/halida-leke-olursa-ne-yapmali": {
+    "title": "Halıya Bir Şey Döküldü: Yıkatmadan Önce Ne Yapmalı? | İpek Halı Yıkama",
+    "description": "Halıya bir şey döküldüğünde lekeyi ovalamadan emdirin, ürünleri karıştırmayın. Halıyı yıkamaya verirken lekenin türünü ve zamanını söyleyin.",
+    "breadcrumb": "Halıda leke olursa ne yapmalı?",
+    "parent": "/blog",
+    "published": "2026-12-02T09:00:00+03:00"
+  },
+  "/blog/evde-mi-fabrikada-mi-hali-yikama": {
+    "title": "Halı Evde mi Yıkanmalı, Fabrikada mı? | İpek Halı Yıkama Isparta",
+    "description": "Fabrikada halı çırpılır, otomatik makinede yıkanır, basınçlı suyla durulanır ve kapalı odalarda kurutulur. Evde yıkamayla farkları ölçülü bir dille.",
+    "breadcrumb": "Evde mi, fabrikada mı?",
+    "parent": "/blog",
+    "published": "2026-12-02T09:00:00+03:00"
+  },
   "/yorgan-battaniye-yikama": {
     "title": "Isparta Yorgan ve Battaniye Yıkama | İpek Halı Yıkama",
     "description": "Isparta’da yorgan ve battaniye yıkama. Ürün türüne uygun yıkama ve güncel fiyat bilgisi için İpek Halı Yıkama’yı arayın: 0246 242 99 99.",
@@ -218,6 +256,9 @@ export function jsonLdScript(value: unknown) {
   return { type: 'application/ld+json', children: serializeJsonLd(value) }
 }
 
+type PageEntry = { title: string; description: string; breadcrumb: string; parent?: PagePath; published?: string }
+const pageEntry = (path: PagePath): PageEntry => PAGES[path] as PageEntry
+
 export function canonicalUrl(path: PagePath): string {
   return SITE_URL + path
 }
@@ -244,13 +285,33 @@ export function createPageHead(path: PagePath) {
   }]
 
   if (path !== '/') {
+    const entry = pageEntry(path)
+    const trail: { name: string; item: string }[] = [{ name: 'Ana sayfa', item: SITE_URL + '/' }]
+    if (entry.parent) trail.push({ name: pageEntry(entry.parent).breadcrumb, item: canonicalUrl(entry.parent) })
+    trail.push({ name: page.breadcrumb, item: url })
     graph.push({
       '@type': 'BreadcrumbList',
       '@id': breadcrumbId,
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE_URL + '/' },
-        { '@type': 'ListItem', position: 2, name: page.breadcrumb, item: url },
-      ],
+      itemListElement: trail.map((step, index) => ({ '@type': 'ListItem', position: index + 1, ...step })),
+    })
+  }
+
+  // Blog yazıları: yazar ve yayıncı işletmenin kendisidir; kişi adı kullanılmaz.
+  const published = pageEntry(path).published
+  if (published) {
+    graph.push({
+      '@type': 'BlogPosting',
+      '@id': url + '#article',
+      headline: page.title.split(' | ')[0],
+      description: page.description,
+      url,
+      mainEntityOfPage: { '@id': url + '#webpage' },
+      inLanguage: 'tr-TR',
+      datePublished: published,
+      dateModified: published,
+      author: { '@id': BUSINESS_ID },
+      publisher: { '@id': BUSINESS_ID },
+      image: SHARE_IMAGE,
     })
   }
 
