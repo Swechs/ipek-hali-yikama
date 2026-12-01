@@ -99,7 +99,7 @@ test('site identity has the published address, hours, working local assets and o
   assert.match(ads[0].children, /AW-881695776\/KvyiCJ2XzL8dEKC4tqQD/)
   const business = graph.find(node => [].concat(node['@type']).includes('LocalBusiness'))
   assert.deepEqual(business['@type'], ['LocalBusiness', 'DryCleaningOrLaundry'])
-  assert.equal(business.foundingDate, undefined)
+  assert.equal(business.foundingDate, '2014')
   assert.ok(business.sameAs.includes('https://www.facebook.com/ispartaipekhaliyikama'))
   assert.ok(business.sameAs.includes('https://www.youtube.com/channel/UCFs8DRRZvtwLHHCnyK7X67Q'))
   assert.deepEqual([business.geo.latitude, business.geo.longitude], [37.7603559, 30.61181])
