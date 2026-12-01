@@ -91,21 +91,21 @@ export const PAGES = {
     "description": "Halılar çoğu evde yılda bir kez yıkatılır; çocuk, evcil hayvan veya alerji varsa yılda iki kez önerilir. Yıkama zamanının geldiğini gösteren işaretler.",
     "breadcrumb": "Halı ne sıklıkla yıkatılmalı?",
     "parent": "/blog",
-    "published": "2026-12-02"
+    "published": "2026-12-02T09:00:00+03:00"
   },
   "/blog/halida-leke-olursa-ne-yapmali": {
     "title": "Halıya Bir Şey Döküldü: Yıkatmadan Önce Ne Yapmalı? | İpek Halı Yıkama",
     "description": "Halıya bir şey döküldüğünde lekeyi ovalamadan emdirin, ürünleri karıştırmayın. Halıyı yıkamaya verirken lekenin türünü ve zamanını söyleyin.",
     "breadcrumb": "Halıda leke olursa ne yapmalı?",
     "parent": "/blog",
-    "published": "2026-12-02"
+    "published": "2026-12-02T09:00:00+03:00"
   },
   "/blog/evde-mi-fabrikada-mi-hali-yikama": {
     "title": "Halı Evde mi Yıkanmalı, Fabrikada mı? | İpek Halı Yıkama Isparta",
     "description": "Fabrikada halı çırpılır, otomatik makinede yıkanır, basınçlı suyla durulanır ve kapalı odalarda kurutulur. Evde yıkamayla farkları ölçülü bir dille.",
     "breadcrumb": "Evde mi, fabrikada mı?",
     "parent": "/blog",
-    "published": "2026-12-02"
+    "published": "2026-12-02T09:00:00+03:00"
   },
   "/yorgan-battaniye-yikama": {
     "title": "Isparta Yorgan ve Battaniye Yıkama | İpek Halı Yıkama",

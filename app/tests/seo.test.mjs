@@ -150,8 +150,9 @@ test('page schemas connect to the same business and breadcrumbs use the visible 
     if (routePath.startsWith('/blog/')) {
       assert.equal(article.author['@id'], seo.BUSINESS_ID)
       assert.equal(article.publisher['@id'], seo.BUSINESS_ID)
-      assert.match(article.datePublished, /^\d{4}-\d{2}-\d{2}$/)
-      assert.match(article.dateModified, /^\d{4}-\d{2}-\d{2}$/)
+      // Google, saat dilimi içeren tam ISO 8601 tarih bekler.
+      assert.match(article.datePublished, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/)
+      assert.match(article.dateModified, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/)
     } else {
       assert.equal(article, undefined)
     }
