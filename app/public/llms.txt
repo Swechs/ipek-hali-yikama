@@ -29,13 +29,19 @@
 
 - [Ana sayfa](https://www.ispartaipekhaliyikama.com/): Hizmetler, fiyat tahmini, yıkama süreci ve servis alanı.
 - [Halı yıkama](https://www.ispartaipekhaliyikama.com/hali-yikama): 25 fırçalı sistem, m² fiyatı ve fiyat hesaplayıcı.
+- [Halı yıkama fiyatları](https://www.ispartaipekhaliyikama.com/hali-yikama-fiyatlari): Halı ölçüsüne göre fiyat tablosu, örnek sipariş ve m² hesaplama.
 - [Koltuk yıkama](https://www.ispartaipekhaliyikama.com/koltuk-yikama): Evde yerinde koltuk yıkama ve takım fiyatı.
 - [Stor perde yıkama](https://www.ispartaipekhaliyikama.com/perde-yikama): Özel stor perde yıkama makinesiyle temizlik.
 - [Yorgan ve battaniye yıkama](https://www.ispartaipekhaliyikama.com/yorgan-battaniye-yikama): Ürün türüne uygun yıkama ve fiyat bilgisi.
 - [Nasıl yıkanır?](https://www.ispartaipekhaliyikama.com/nasil-yikanir): 7 aşamalı profesyonel halı yıkama sistemi.
 - [Servis bölgeleri](https://www.ispartaipekhaliyikama.com/hizmet-bolgeleri): Isparta merkez, Atabey, Eğirdir ve köy güzergâhları.
+- [Eğirdir halı yıkama](https://www.ispartaipekhaliyikama.com/egirdir-hali-yikama): Eğirdir için Salı ve Cuma servisi, ücretsiz alım ve teslimat.
+- [Atabey halı yıkama](https://www.ispartaipekhaliyikama.com/atabey-hali-yikama): Atabey ve İslamköy için Salı ve Cuma servisi.
 - [Sık sorulan sorular](https://www.ispartaipekhaliyikama.com/sss): Yıkama, teslim süresi, fiyat ve ödeme soruları.
 - [İletişim](https://www.ispartaipekhaliyikama.com/iletisim): Telefon, WhatsApp, adres ve çalışma saatleri.
 - [Hakkımızda](https://www.ispartaipekhaliyikama.com/hakkimizda): İşletme ve tesis hakkında bilgi.
 - [Bilgi merkezi](https://www.ispartaipekhaliyikama.com/blog): Halı ve ev tekstili bakımı üzerine kısa yazılar.
+- [Halı ne sıklıkla yıkatılmalı?](https://www.ispartaipekhaliyikama.com/blog/hali-ne-siklikla-yikanmali): Yıkama sıklığı ve yıkama zamanının geldiğini gösteren işaretler.
+- [Halıda leke olursa ne yapmalı?](https://www.ispartaipekhaliyikama.com/blog/halida-leke-olursa-ne-yapmali): Leke anında yapılacaklar ve yapılmaması gerekenler.
+- [Halı evde mi, fabrikada mı yıkanmalı?](https://www.ispartaipekhaliyikama.com/blog/evde-mi-fabrikada-mi-hali-yikama): Fabrikada uygulanan yedi aşama ve evde yıkamanın zorlukları.
 - [Çerez ve gizlilik politikası](https://www.ispartaipekhaliyikama.com/cerez-politikasi): Çerezler ve KVKK bilgilendirmesi.

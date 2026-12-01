@@ -46,8 +46,8 @@ function Page() {
       <div className="container area-layout">
         <SectionHead eyebrow="SERVİS GÜNÜNÜZÜ ÖĞRENİN" title="Adresinizi paylaşın." copy="Bölgeniz listede yoksa da arayın; yakın çevre güzergâhına uygunluğu birlikte teyit edelim." />
         <div className="feature-rows">
-          <article className="feature-row"><span className="feature-mark">01</span><div><h3>Atabey</h3><p>Salı · Cuma</p></div></article>
-          <article className="feature-row"><span className="feature-mark">02</span><div><h3>Eğirdir</h3><p>Salı · Cuma</p></div></article>
+          <article className="feature-row"><span className="feature-mark">01</span><div><h3><a href="/atabey-hali-yikama">Atabey halı yıkama</a></h3><p>Salı · Cuma</p></div></article>
+          <article className="feature-row"><span className="feature-mark">02</span><div><h3><a href="/egirdir-hali-yikama">Eğirdir halı yıkama</a></h3><p>Salı · Cuma</p></div></article>
           <article className="feature-row"><span className="feature-mark">03</span><div><h3>Ücretsiz alım ve teslimat</h3><p>Belirtilen servis bölgelerinde halı servisi ücretsizdir.</p></div></article>
         </div>
       </div>

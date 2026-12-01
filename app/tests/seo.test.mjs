@@ -62,13 +62,14 @@ const load = loader()
 const seo = load('src/lib/seo.ts')
 const routes = Object.keys(seo.PAGES).map(routePath => ({
   path: routePath,
-  route: load('src/routes/' + (routePath === '/' ? 'index' : routePath.slice(1)) + '.tsx').Route,
+  // Blog yazıları /blog sayfasının altına yerleşmeyen (blog_.*) dosyalardadır.
+  route: load('src/routes/' + (routePath === '/' ? 'index' : routePath.slice(1).replace(/^blog\//, 'blog_.')) + '.tsx').Route,
 }))
 
 test('every public route returns a unique canonical and matching search/social metadata', () => {
   const canonicals = new Set()
   for (const { path: routePath, route } of routes) {
-    assert.equal(route.path, routePath)
+    assert.equal(route.path.replace(/^\/blog_\//, '/blog/'), routePath)
     const head = route.head()
     const canonicalsForPage = head.links.filter(link => link.rel === 'canonical')
     assert.equal(canonicalsForPage.length, 1)
@@ -85,7 +86,8 @@ test('every public route returns a unique canonical and matching search/social m
     assert.equal(head.meta.find(meta => meta.property === 'og:url').content, canonical)
     assert.ok(title.includes('İpek') && description.length > 40)
   }
-  assert.equal(canonicals.size, 12)
+  assert.equal(canonicals.size, Object.keys(seo.PAGES).length)
+  assert.equal(canonicals.size, 18)
 })
 
 test('site identity has the published address, hours, working local assets and one consistent phone', () => {
@@ -136,10 +138,22 @@ test('page schemas connect to the same business and breadcrumbs use the visible 
     if (routePath === '/') {
       assert.equal(breadcrumbs, undefined)
     } else {
-      assert.equal(breadcrumbs.itemListElement.length, 2)
-      assert.equal(breadcrumbs.itemListElement[0].item, seo.SITE_URL + '/')
-      assert.equal(breadcrumbs.itemListElement[1].item, seo.SITE_URL + routePath)
-      assert.equal(breadcrumbs.itemListElement[1].name, seo.PAGES[routePath].breadcrumb)
+      const parent = seo.PAGES[routePath].parent
+      const items = breadcrumbs.itemListElement
+      assert.equal(items.length, parent ? 3 : 2)
+      assert.equal(items[0].item, seo.SITE_URL + '/')
+      if (parent) assert.equal(items[1].item, seo.SITE_URL + parent)
+      assert.equal(items.at(-1).item, seo.SITE_URL + routePath)
+      assert.equal(items.at(-1).name, seo.PAGES[routePath].breadcrumb)
+    }
+    const article = graph.find(node => node['@type'] === 'BlogPosting')
+    if (routePath.startsWith('/blog/')) {
+      assert.equal(article.author['@id'], seo.BUSINESS_ID)
+      assert.equal(article.publisher['@id'], seo.BUSINESS_ID)
+      assert.match(article.datePublished, /^\d{4}-\d{2}-\d{2}$/)
+      assert.match(article.dateModified, /^\d{4}-\d{2}-\d{2}$/)
+    } else {
+      assert.equal(article, undefined)
     }
   }
 })
