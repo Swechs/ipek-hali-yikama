@@ -3,6 +3,8 @@ export const SITE_URL = 'https://www.ispartaipekhaliyikama.com'
 export const SITE_HOST = 'www.ispartaipekhaliyikama.com'
 export const GOOGLE_PROFILE_URL = 'https://share.google/LALgrnjImNq55lYIv'
 export const INSTAGRAM_URL = 'https://www.instagram.com/ispartaipekhaliyikama/'
+export const FACEBOOK_URL = 'https://www.facebook.com/ispartaipekhaliyikama'
+export const YOUTUBE_URL = 'https://www.youtube.com/channel/UCFs8DRRZvtwLHHCnyK7X67Q'
 export const BUSINESS_ID = SITE_URL + '/#business'
 export const WEBSITE_ID = SITE_URL + '/#website'
 export const SHARE_IMAGE = SITE_URL + sitePhotos.washing.src
@@ -84,11 +86,37 @@ const areaServed = [
     .map(name => ({ '@type': 'Place', name })),
 ]
 
+// Yalnız sitede yazan fiyatlar kullanılır; fiyatı olmayan hizmete fiyat yazılmaz.
+const catalogItem = (name: string, path: string, offer: Record<string, unknown> = {}) => ({
+  '@type': 'Offer',
+  itemOffered: { '@type': 'Service', name, url: SITE_URL + path },
+  ...offer,
+})
+
+const OFFER_CATALOG = {
+  '@type': 'OfferCatalog',
+  name: 'İpek Halı Yıkama hizmetleri',
+  itemListElement: [
+    catalogItem('Halı yıkama', '/hali-yikama', {
+      description: 'Halı yıkama 130 TL/m². 6 m² ve altındaki siparişlerde minimum ücret 780 TL.',
+      priceSpecification: [
+        { '@type': 'UnitPriceSpecification', price: '130', priceCurrency: 'TRY', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'm²' } },
+        { '@type': 'PriceSpecification', minPrice: '780', priceCurrency: 'TRY', description: '6 m² ve altındaki siparişlerde minimum ücret' },
+      ],
+    }),
+    catalogItem('Koltuk yıkama', '/koltuk-yikama', { description: '3+3+1+1 koltuk takımı, evde yerinde yıkama.', price: '2500', priceCurrency: 'TRY' }),
+    catalogItem('Stor perde yıkama', '/perde-yikama'),
+    catalogItem('Yorgan yıkama', '/yorgan-battaniye-yikama'),
+    catalogItem('Battaniye yıkama', '/yorgan-battaniye-yikama'),
+    catalogItem('Ücretsiz halı alım ve teslimat', '/hizmet-bolgeleri', { price: '0', priceCurrency: 'TRY', description: 'Hizmet bölgelerinde halı alım ve teslimatı ücretsizdir.' }),
+  ],
+}
+
 export const SITE_SCHEMA = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'LocalBusiness',
+      '@type': ['LocalBusiness', 'DryCleaningOrLaundry'],
       '@id': BUSINESS_ID,
       name: 'İpek Halı Yıkama',
       alternateName: 'İpek Halı ve Koltuk Yıkama',
@@ -102,8 +130,13 @@ export const SITE_SCHEMA = {
         streetAddress: 'Sav Kasabası, Fatih Mahallesi, 528 Sokak No:5',
         addressLocality: 'Isparta Merkez',
         addressRegion: 'Isparta',
+        postalCode: '32100',
         addressCountry: 'TR',
       },
+      // Google İşletme Profili pininden alındı (kgmid /g/11b_2nsr70).
+      geo: { '@type': 'GeoCoordinates', latitude: 37.7603559, longitude: 30.61181 },
+      priceRange: '130 TL/m² (minimum 780 TL)',
+      currenciesAccepted: 'TRY',
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: '+905422471836',
@@ -113,7 +146,7 @@ export const SITE_SCHEMA = {
       },
       paymentAccepted: 'Kredi kartı',
       hasMap: GOOGLE_PROFILE_URL,
-      sameAs: [INSTAGRAM_URL, GOOGLE_PROFILE_URL],
+      sameAs: [INSTAGRAM_URL, FACEBOOK_URL, YOUTUBE_URL, GOOGLE_PROFILE_URL],
       openingHoursSpecification: [{
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
@@ -121,6 +154,7 @@ export const SITE_SCHEMA = {
         closes: '21:00',
       }],
       areaServed,
+      hasOfferCatalog: OFFER_CATALOG,
     },
     {
       '@type': 'WebSite',

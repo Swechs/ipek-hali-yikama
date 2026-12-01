@@ -97,7 +97,20 @@ test('site identity has the published address, hours, working local assets and o
   assert.equal(ads.length, 1)
   assert.match(ads[0].children, /AW-881695776\/ITYgCJqXzL8dEKC4tqQD/)
   assert.match(ads[0].children, /AW-881695776\/KvyiCJ2XzL8dEKC4tqQD/)
-  const business = graph.find(node => node['@type'] === 'LocalBusiness')
+  const business = graph.find(node => [].concat(node['@type']).includes('LocalBusiness'))
+  assert.deepEqual(business['@type'], ['LocalBusiness', 'DryCleaningOrLaundry'])
+  assert.equal(business.foundingDate, undefined)
+  assert.ok(business.sameAs.includes('https://www.facebook.com/ispartaipekhaliyikama'))
+  assert.ok(business.sameAs.includes('https://www.youtube.com/channel/UCFs8DRRZvtwLHHCnyK7X67Q'))
+  assert.deepEqual([business.geo.latitude, business.geo.longitude], [37.7603559, 30.61181])
+  const offers = business.hasOfferCatalog.itemListElement
+  assert.equal(offers.length, 6)
+  assert.equal(offers[0].priceSpecification[0].price, '130')
+  assert.equal(offers[0].priceSpecification[1].minPrice, '780')
+  for (const name of ['Stor perde yıkama', 'Yorgan yıkama', 'Battaniye yıkama']) {
+    const offer = offers.find(item => item.itemOffered.name === name)
+    assert.ok(offer && offer.price === undefined && offer.priceSpecification === undefined)
+  }
   assert.equal(business.telephone, '+902462429999')
   assert.equal(business.contactPoint.telephone, '+905422471836')
   assert.equal(business.address.streetAddress, 'Sav Kasabası, Fatih Mahallesi, 528 Sokak No:5')
@@ -111,7 +124,6 @@ test('site identity has the published address, hours, working local assets and o
     assert.ok(existsSync(path.join(app, 'public', url.pathname)))
   }
   assert.equal(business.aggregateRating, undefined)
-  assert.equal(business.geo, undefined)
 })
 
 test('page schemas connect to the same business and breadcrumbs use the visible hierarchy', () => {
