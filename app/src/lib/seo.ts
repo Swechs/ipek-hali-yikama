@@ -135,6 +135,7 @@ export const SITE_SCHEMA = {
       },
       // Google İşletme Profili pininden alındı (kgmid /g/11b_2nsr70).
       geo: { '@type': 'GeoCoordinates', latitude: 37.7603559, longitude: 30.61181 },
+      foundingDate: '2014',
       priceRange: '130 TL/m² (minimum 780 TL)',
       currenciesAccepted: 'TRY',
       contactPoint: {
