@@ -32,7 +32,7 @@ const fontLoader = { children: '(function(){var l=document.createElement("link")
 
 function buildHead(m: AppMeta) {
   const t = m.og_title ?? "İpek Halı Yıkama — Isparta";
-  const d = m.og_description ?? "Isparta İpek Halı Yıkama: Halı yıkama 130 TL/m², ücretsiz alım-teslimat. 0246 242 99 99";
+  const d = m.og_description ?? "Isparta İpek Halı Yıkama: ücretsiz halı alım ve teslimat. Hemen arayın: 0246 242 99 99";
   const img = m.og_image_url ? new URL(m.og_image_url, SITE_URL).href : "https://www.ispartaipekhaliyikama.com/ipek-logo.png";
   const fav = toOwnAssetUrl(m.favicon_url);
   return {
