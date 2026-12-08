@@ -85,6 +85,10 @@ test('every public route returns a unique canonical and matching search/social m
     assert.equal(head.meta.find(meta => meta.name === 'twitter:description').content, description)
     assert.equal(head.meta.find(meta => meta.property === 'og:url').content, canonical)
     assert.ok(title.includes('İpek') && description.length > 40)
+    // Müşteri isteği: arama başlığında ve açıklamasında fiyat yok, Google'da kesilmeyecek uzunluk.
+    assert.doesNotMatch(title + ' ' + description, /TL|₺|\b130\b|\b780\b|2\.500/, routePath)
+    assert.ok(title.length <= 60, routePath + " title " + title.length)
+    assert.ok(description.length <= 155, routePath + " description " + description.length)
   }
   assert.equal(canonicals.size, Object.keys(seo.PAGES).length)
   assert.equal(canonicals.size, 18)
@@ -189,6 +193,7 @@ test('sitemap and robots handlers return all canonical URLs and crawlable conten
   const xml = await response.text()
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1])
   assert.deepEqual(urls.sort(), routes.map(route => seo.SITE_URL + route.path).sort())
+  assert.equal([...xml.matchAll(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g)].length, urls.length)
   const robots = await load('src/routes/robots[.]txt.ts').Route.server.handlers.GET({ request: new Request(seo.SITE_URL + '/robots.txt') })
   assert.match(robots.headers.get('content-type'), /^text\/plain/)
   const text = await robots.text()
