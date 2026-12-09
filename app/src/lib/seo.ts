@@ -15,8 +15,8 @@ export const HERO_POSTER_WEBP_1440 = '/images/isparta-ipek-hali-yikama-hatti-144
 // The same page inventory supplies metadata, breadcrumbs and the XML sitemap.
 export const PAGES = {
   "/": {
-    "title": "Isparta Halı Yıkama | 130 TL/m² – İpek Halı Yıkama",
-    "description": "Isparta’da halı yıkama 130 TL/m², minimum ücret 780 TL. Ücretsiz halı alım ve teslimat; koltuk, perde ve yorgan yıkama. 0246 242 99 99.",
+    "title": "İpek Halı Yıkama | Isparta Halı Yıkama, Ücretsiz Servis",
+    "description": "Isparta’da sıcak suyla halı yıkama. Halınızı kapınızdan alıp 2 günde teslim ediyoruz. Ücretsiz alım ve teslimat, hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Ana sayfa"
   },
   "/blog": {
@@ -26,7 +26,7 @@ export const PAGES = {
   },
   "/cerez-politikasi": {
     "title": "Çerez ve Gizlilik Politikası | İpek Halı Yıkama",
-    "description": "İpek Halı Yıkama web sitesinde kullanılan çerezler, Google reklam ölçümü, kişisel verilerin işlenmesi ve KVKK kapsamındaki haklarınız hakkında bilgilendirme.",
+    "description": "İpek Halı Yıkama sitesinde kullanılan çerezler, Google reklam ölçümü, kişisel verilerin işlenmesi ve KVKK kapsamındaki haklarınız hakkında bilgilendirme.",
     "breadcrumb": "Çerez ve gizlilik politikası"
   },
   "/hakkimizda": {
@@ -35,13 +35,13 @@ export const PAGES = {
     "breadcrumb": "Hakkımızda"
   },
   "/hali-yikama": {
-    "title": "Isparta Halı Yıkama | 25 Fırçalı Sistem – İpek Halı Yıkama",
-    "description": "İpek Halı Yıkama’da halılarınız önce çırpma makinesinden geçirilir, 25 fırçalı sistemde sıcak suyla yıkanır, 3 bar basınçla durulanır, kapalı odalarda kurutulur ve otomatik poşetlenir.",
+    "title": "Isparta Halı Yıkama | Kapıdan Alım, 2 Günde Teslim – İpek",
+    "description": "25 fırçalı sistemde sıcak suyla halı yıkama, kapalı odada kurutma. Halınızı kapınızdan alalım, hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Halı yıkama"
   },
   "/hizmet-bolgeleri": {
-    "title": "Isparta Halı Yıkama Servis Bölgeleri | Atabey, Eğirdir — İpek",
-    "description": "İpek Halı Yıkama servis bölgeleri: Isparta merkez, Atabey, Eğirdir ve çevre köyler. Atabey ve Eğirdir güzergâhı Salı ve Cuma. Alım ve teslimat ücretsiz.",
+    "title": "Isparta Halı Yıkama Servis Bölgesi | Atabey, Eğirdir – İpek",
+    "description": "Isparta Merkez, Atabey, Eğirdir ve çevre köylerde ücretsiz halı alım ve teslimat. Servis günü için arayın: 0246 242 99 99.",
     "breadcrumb": "Servis bölgeleri"
   },
   "/iletisim": {
@@ -50,39 +50,39 @@ export const PAGES = {
     "breadcrumb": "İletişim"
   },
   "/koltuk-yikama": {
-    "title": "Isparta Koltuk Yıkama | Yerinde Hizmet – İpek Halı Yıkama",
-    "description": "Isparta’da koltuklarınızı evinizde yerinde yıkıyoruz. 3+3+1+1 koltuk takımı 2.500 TL; farklı takımlar için fiyat alın. Randevu: 0246 242 99 99.",
+    "title": "Isparta Koltuk Yıkama | Evinizde Yerinde – İpek Halı Yıkama",
+    "description": "Isparta’da koltuklarınızı evinizde yerinde yıkıyoruz. Koltuk takımınız için randevu alın, hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Koltuk yıkama"
   },
   "/nasil-yikanir": {
-    "title": "7 Aşamalı Halı Yıkama Sistemi | İpek Halı Yıkama Isparta",
-    "description": "Çırpma, 25 fırçalı sıcak su yıkama, 3 bar durulama, sıkma, kapalı kurutma, paketleme ve otomatik poşetleme. İpek Halı Yıkama’nın 7 aşamalı sistemi.",
+    "title": "Isparta Halı Yıkama Süreci | 7 Aşamalı Sistem – İpek",
+    "description": "Çırpma, 25 fırçalı sıcak su yıkama, 3 bar durulama, sıkma, kapalı kurutma, paketleme ve poşetleme. Halınızı kapınızdan alalım: 0246 242 99 99.",
     "breadcrumb": "Nasıl yıkanır?"
   },
   "/perde-yikama": {
-    "title": "Isparta Stor Perde Yıkama | Makineli Sistem – İpek Halı Yıkama",
-    "description": "Isparta’da stor perdeleriniz özel stor perde yıkama makinesinde temizlenir. Perde türü ve ölçüsüne göre fiyat için 0246 242 99 99.",
+    "title": "Isparta Stor Perde Yıkama | Makinede – İpek Halı Yıkama",
+    "description": "Isparta’da stor perdeleriniz özel stor perde yıkama makinesinde temizlenir. Perde türü ve ölçüsünü söyleyin, hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Stor perde yıkama"
   },
   "/sss": {
-    "title": "Sık Sorulan Sorular | İpek Halı Yıkama Isparta",
-    "description": "İpek Halı Yıkama’da halılar nasıl yıkanır, kaç günde teslim edilir, yerinde koltuk yıkama, stor perde, yorgan ve kredi kartıyla ödeme hakkında sorular.",
+    "title": "Isparta Halı Yıkama SSS | Teslim, Servis, Ödeme – İpek",
+    "description": "Halılar nasıl yıkanır, kaç günde teslim edilir, servis hangi günler gelir? Koltuk, perde, yorgan ve ödeme soruları. Arayın: 0246 242 99 99.",
     "breadcrumb": "Sık sorulan sorular"
   },
   "/hali-yikama-fiyatlari": {
-    "title": "Isparta Halı Yıkama Fiyatları 2026 | 130 TL/m² – İpek Halı Yıkama",
-    "description": "İpek Halı Yıkama 2026 halı yıkama ücreti 130 TL/m², minimum 780 TL. Halı ölçüsüne göre fiyat tablosu, örnek sipariş ve m² hesaplama. Alım ve teslimat ücretsiz.",
+    "title": "Isparta Halı Yıkama Fiyatları | Ücretsiz Servis – İpek",
+    "description": "Halı yıkama ücretinin m² ile nasıl hesaplandığını ve fiyat tablosunu görün. Ücretsiz alım ve teslimat için hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Halı yıkama fiyatları"
   },
   "/egirdir-hali-yikama": {
-    "title": "Eğirdir Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek Halı Yıkama",
-    "description": "Eğirdir'e Salı ve Cuma günleri halı servisi. Halılar adresinizden ücretsiz alınır, Sav'daki fabrikada 7 aşamada yıkanır. 130 TL/m², minimum 780 TL.",
+    "title": "Eğirdir Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek",
+    "description": "Eğirdir’e Salı ve Cuma halı servisi. Halınızı adresinizden ücretsiz alıp Sav’daki fabrikada 7 aşamada yıkıyoruz. Hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Eğirdir halı yıkama",
     "parent": "/hizmet-bolgeleri"
   },
   "/atabey-hali-yikama": {
-    "title": "Atabey Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek Halı Yıkama",
-    "description": "Atabey ve İslamköy için Salı ve Cuma halı servisi. Ücretsiz alım ve teslimat, 25 fırçalı sistemde sıcak suyla yıkama. Halı yıkama 130 TL/m².",
+    "title": "Atabey Halı Yıkama | Salı ve Cuma Ücretsiz Servis – İpek",
+    "description": "Atabey ve İslamköy’e Salı ve Cuma halı servisi. Ücretsiz alım ve teslimat, 25 fırçalı sistemde sıcak suyla yıkama. Arayın: 0246 242 99 99.",
     "breadcrumb": "Atabey halı yıkama",
     "parent": "/hizmet-bolgeleri"
   },
@@ -94,22 +94,22 @@ export const PAGES = {
     "published": "2026-12-02T09:00:00+03:00"
   },
   "/blog/halida-leke-olursa-ne-yapmali": {
-    "title": "Halıya Bir Şey Döküldü: Yıkatmadan Önce Ne Yapmalı? | İpek Halı Yıkama",
+    "title": "Halıya Bir Şey Döküldü: Ne Yapmalı? | İpek Halı Yıkama",
     "description": "Halıya bir şey döküldüğünde lekeyi ovalamadan emdirin, ürünleri karıştırmayın. Halıyı yıkamaya verirken lekenin türünü ve zamanını söyleyin.",
     "breadcrumb": "Halıda leke olursa ne yapmalı?",
     "parent": "/blog",
     "published": "2026-12-02T09:00:00+03:00"
   },
   "/blog/evde-mi-fabrikada-mi-hali-yikama": {
-    "title": "Halı Evde mi Yıkanmalı, Fabrikada mı? | İpek Halı Yıkama Isparta",
+    "title": "Halı Evde mi, Fabrikada mı Yıkanmalı? | İpek Halı Yıkama",
     "description": "Fabrikada halı çırpılır, otomatik makinede yıkanır, basınçlı suyla durulanır ve kapalı odalarda kurutulur. Evde yıkamayla farkları ölçülü bir dille.",
     "breadcrumb": "Evde mi, fabrikada mı?",
     "parent": "/blog",
     "published": "2026-12-02T09:00:00+03:00"
   },
   "/yorgan-battaniye-yikama": {
-    "title": "Isparta Yorgan ve Battaniye Yıkama | İpek Halı Yıkama",
-    "description": "Isparta’da yorgan ve battaniye yıkama. Ürün türüne uygun yıkama ve güncel fiyat bilgisi için İpek Halı Yıkama’yı arayın: 0246 242 99 99.",
+    "title": "Isparta Yorgan ve Battaniye Yıkama | Hemen Arayın – İpek",
+    "description": "Isparta’da yorgan ve battaniye yıkama. Ürün türüne uygun yıkama ve servis bilgisi için hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Yorgan ve battaniye"
   },
 } as const
@@ -352,9 +352,12 @@ export function createPageHead(path: PagePath) {
   }
 }
 
+// Site içeriği her yayınlandığında güncellenir.
+export const SITEMAP_LASTMOD = '2026-12-08'
+
 export function createSitemap(): string {
   const urls = (Object.keys(PAGES) as PagePath[])
-    .map(path => '  <url><loc>' + canonicalUrl(path) + '</loc></url>').join('\n')
+    .map(path => '  <url><loc>' + canonicalUrl(path) + '</loc><lastmod>' + SITEMAP_LASTMOD + '</lastmod></url>').join('\n')
   return '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>'
 }
