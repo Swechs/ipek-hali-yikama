@@ -5,7 +5,9 @@ import '../hero-refresh.css'
 import { ContactBand, CarpetStages, FaqRows, PHONE, WA, SectionHead, PaymentNote } from '../components/site-ui'
 import { VideoGallery } from '../components/site-media'
 import { ServiceAreaMap } from '../components/service-area-map'
-export const Route=createFileRoute('/')({head: () => createPageHead('/'), component:Home})
+// ChatGPT işletme profili doğrulaması için ana sayfada kalmalı.
+const BUSINESS_PROFILE_VERIFICATION = 'Bq8ZhKrzoA8uu9apFfwkcmyk6sifpJ9nK9RFaJbxwr4'
+export const Route=createFileRoute('/')({head: () => { const head = createPageHead('/'); return { ...head, meta: [...head.meta, { name: 'business-profile-verification', content: BUSINESS_PROFILE_VERIFICATION }] } }, component:Home})
 const faqs:[string,string][]=[['Halı yıkama m² fiyatı ne kadar?','Halı yıkama ücreti 130 TL/m²’dir. 6 m² ve altındaki siparişlerde minimum ücret 780 TL olarak uygulanır.'],['Halı alım ve teslimat ücretsiz mi?','Evet. Hizmet bölgelerimizde halı alım ve teslimat servisi ücretsizdir.'],['Halılar ne zaman teslim edilir?','Genellikle 2 günde teslim edilir. Yoğun dönemlerde süre 2–3 güne çıkabilir.'],['Atabey ve Eğirdir’e hangi günler servis var?','Atabey, Eğirdir ve yakın köy güzergâhları Salı ve Cuma günleri planlanır. Adresinizi arayıp teyit edebilirsiniz.'],['Kredi kartıyla ödeme yapabilir miyim?','Evet. Hem fabrikamızda hem de halı teslimatı sırasında kredi kartıyla ödeme yapabilirsiniz.']]
 function Home(){const [area,setArea]=useState('12');const sqm=Math.max(0,Number(area)||0);const price=sqm===0?0:sqm<=6?780:sqm*130;const faqSchema={'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqs.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))};return <>
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html:serializeJsonLd(faqSchema)}}/>
