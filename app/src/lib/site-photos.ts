@@ -38,6 +38,18 @@ export const sitePhotos = {
     "width": 1440,
     "height": 810
   },
+  "beating": {
+    "src": "/images/isparta-ipek-hali-cirpma.jpg",
+    "alt": "İpek Halı Yıkama tesisindeki halı çırpma makinesi",
+    "width": 1440,
+    "height": 810
+  },
+  "bagging": {
+    "src": "/images/isparta-ipek-hali-posetleme.jpg",
+    "alt": "İpek Halı Yıkama tesisindeki otomatik halı poşetleme makinesi",
+    "width": 1440,
+    "height": 810
+  },
   "facility": {
     "src": "/images/isparta-ipek-yikama-tesisi.jpg",
     "alt": "İpek Halı Yıkama tesisinin yıkama alanından genel görünüm",

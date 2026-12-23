@@ -54,13 +54,13 @@ export function FeatureRows({items}:{items:{title:string;copy:string;mark?:strin
 type CarpetStage = { title: string; copy: string; photo?: SitePhoto }
 // İşletmenin bildirdiği gerçek üretim süreci. Yalnız aşamayı gerçekten gösteren fotoğraf eklenir.
 export const carpetStages: CarpetStage[] = [
-  { title: 'Çırpma', copy: 'Fabrikaya gelen bütün halılar ilk olarak çırpma makinesinden geçirilerek toz ve gevşek kirlerinden arındırılır.' },
+  { title: 'Çırpma', copy: 'Fabrikaya gelen bütün halılar ilk olarak çırpma makinesinden geçirilerek toz ve gevşek kirlerinden arındırılır.', photo: sitePhotos.beating },
   { title: 'Yıkama', copy: 'Halılar 25 fırçalı otomatik halı yıkama makinesinde sıcak suyla yıkanır.', photo: sitePhotos.washing },
   { title: 'Durulama', copy: 'Yıkama hattının sonunda bulunan 3 bar basınçlı durulama sistemi kullanılır.', photo: sitePhotos.washingDetail },
   { title: 'Sıkma', copy: 'Yıkanan halılar sıkma işleminden geçirilir.', photo: sitePhotos.spinning },
   { title: 'Kapalı kurutma', copy: 'Halılar özel kapalı kurutma odalarımızda kurutulur.', photo: sitePhotos.drying },
   { title: 'Paketleme', copy: 'Kuruyan halılar paketleme makinesinde teslimata hazırlanır.', photo: sitePhotos.packing },
-  { title: 'Otomatik poşetleme', copy: 'Halı makineye verildikten sonra otomatik olarak poşetlenir, poşetin ağzı makine tarafından kapatılır ve tünelin diğer tarafından hazır şekilde çıkar.' },
+  { title: 'Otomatik poşetleme', copy: 'Halı makineye verildikten sonra otomatik olarak poşetlenir, poşetin ağzı makine tarafından kapatılır ve tünelin diğer tarafından hazır şekilde çıkar.', photo: sitePhotos.bagging },
 ]
 export function CarpetStages() {
   return <ol className="carpet-stages carpet-stages--seven" aria-label="İpek Halı Yıkama’nın 7 aşamalı halı yıkama sistemi">
