@@ -10,12 +10,12 @@ const serviceFaqs: [string, string][] = [
   ['İpek Halı Yıkama’da halılar nasıl yıkanıyor?', 'Halılar 7 aşamadan geçer: çırpma makinesiyle tozdan arındırma, 25 fırçalı otomatik makinede sıcak suyla yıkama, 3 bar basınçlı durulama, sıkma, özel kapalı odalarda kurutma, paketleme ve otomatik poşetleme.'],
   ['Halılar yıkamadan önce çırpılıyor mu?', 'Evet. Fabrikaya gelen bütün halılar ilk olarak çırpma makinesinden geçirilerek toz ve gevşek kirlerinden arındırılır.'],
   ['Halılar kapalı alanda mı kurutuluyor?', 'Evet. Sıkma işleminden sonra halılar özel kapalı kurutma odalarımızda kurutulur.'],
-  ['Halı yıkama kaç gün sürüyor?', 'Halılar genellikle 2 günde teslim edilir. Yoğun dönemlerde bu süre 2–3 güne çıkabilir.'],
+  ['Halı yıkama kaç gün sürüyor?', 'Halılar 2 günde teslim edilir.'],
   ['Isparta’da yerinde koltuk yıkama yapıyor musunuz?', 'Evet. Koltuk yıkama hizmetini müşterimizin evinde, yerinde yapıyoruz. 3+3+1+1 koltuk takımı yıkama fiyatı 2.500 TL’dir; farklı koltuk takımları için fiyat ayrıca belirlenir.'],
   ['Stor perdeleri makinede mi yıkıyorsunuz?', 'Evet. Stor perdeler özel stor perde yıkama makinesinde temizlenir. Fiyat perde türüne ve ölçüsüne göre belirlenir.'],
   ['Yorgan ve battaniye yıkıyor musunuz?', 'Evet. Yorgan ve battaniyeleri ürün türüne uygun şekilde yıkıyoruz. Güncel fiyat için ürünün türünü, ölçüsünü ve adetini telefonla ya da WhatsApp’tan iletin.'],
   ['Kredi kartıyla ödeme yapabilir miyim?', 'Evet. Hem fabrikamızda hem de halı teslimatı sırasında kredi kartıyla ödeme yapabilirsiniz.'],
-  ['Isparta’da halı yıkama firması seçerken nelere bakılmalı?', 'Halıların firmanın kendi tesisinde mi yıkandığına, hangi makine ve yöntemin kullanıldığına, m² fiyatının açıkça yazılıp yazılmadığına, alım ve teslimatın ücretli olup olmadığına, teslim süresine ve Google yorumlarına bakmanızı öneririz. İpek Halı Yıkama’da halılar Sav Kasabası’ndaki kendi fabrikamızda çırpılır, 25 fırçalı otomatik makinede sıcak suyla yıkanır, 3 bar basınçla durulanır ve kapalı odalarda kurutulur. Halı yıkama ücreti 130 TL/m² olarak açıkça belirtilir, hizmet bölgelerinde alım ve teslimat ücretsizdir ve halılar genellikle 2 günde teslim edilir. Müşteri yorumlarını Google İşletme Profilimizde inceleyebilirsiniz.'],
+  ['Isparta’da halı yıkama firması seçerken nelere bakılmalı?', 'Halıların firmanın kendi tesisinde mi yıkandığına, hangi makine ve yöntemin kullanıldığına, m² fiyatının açıkça yazılıp yazılmadığına, alım ve teslimatın ücretli olup olmadığına, teslim süresine ve Google yorumlarına bakmanızı öneririz. İpek Halı Yıkama’da halılar Sav Kasabası’ndaki kendi fabrikamızda çırpılır, 25 fırçalı otomatik makinede sıcak suyla yıkanır, 3 bar basınçla durulanır ve kapalı odalarda kurutulur. Halı yıkama ücreti 130 TL/m² olarak açıkça belirtilir, hizmet bölgelerinde alım ve teslimat ücretsizdir ve halılar 2 günde teslim edilir. Müşteri yorumlarını Google İşletme Profilimizde inceleyebilirsiniz.'],
 ]
 
 const orderFaqs: [string, string][] = [
@@ -23,7 +23,7 @@ const orderFaqs: [string, string][] = [
   ['Halımı fabrikaya kendim getirebilir miyim?', 'Evet. Fabrikamız Sav Kasabası, Fatih Mahallesi, 528 Sokak No:5, Merkez / Isparta adresindedir. Gelmeden önce arayın.'],
   ['Siparişi nasıl veririm?', 'Telefonla arayın ya da WhatsApp’tan halı sayısını, yaklaşık ölçüsünü ve adresinizi gönderin.'],
   ['Halının m²’si nasıl hesaplanır?', 'Halının eni ve boyu metre cinsinden çarpılır. Örneğin 2 × 3 m halı 6 m²’dir.'],
-  ['Kışın halı yıkatılır mı?', 'Evet. Halılar kapalı kurutma odalarında kurutulur, teslim genellikle 2 gün sürer.'],
+  ['Kışın halı yıkatılır mı?', 'Evet. Halılar kapalı kurutma odalarında kurutulur, teslim 2 gün sürer.'],
 ]
 
 const priceFaqs: [string, string][] = [

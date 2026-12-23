@@ -40,7 +40,7 @@ function Page() {
     </ArticleSection>
 
     <ArticleSection title="Ücret ve servis">
-      <p>Fabrikada halı yıkama ücreti 130 TL/m²’dir; 6 m² ve altındaki siparişlerde minimum ücret 780 TL’dir. Hizmet bölgelerinde halılar adresinizden ücretsiz alınır ve genellikle 2 günde teslim edilir. <a href="/hali-yikama-fiyatlari">Fiyat tablosu</a></p>
+      <p>Fabrikada halı yıkama ücreti 130 TL/m²’dir; 6 m² ve altındaki siparişlerde minimum ücret 780 TL’dir. Hizmet bölgelerinde halılar adresinizden ücretsiz alınır ve 2 günde teslim edilir. <a href="/hali-yikama-fiyatlari">Fiyat tablosu</a></p>
     </ArticleSection>
   </ContentPage>
 }

@@ -6,7 +6,7 @@ export const Route = createFileRoute('/blog_/hali-ne-siklikla-yikanmali')({ head
 
 const faqs: Faq[] = [
   ['Halı yılda kaç kez yıkatılmalı?', 'Çoğu evde yılda bir kez yeterlidir. Küçük çocuk, evcil hayvan veya alerjisi olan biri varsa ya da halı çok kullanılan bir odadaysa yılda iki kez yıkatmak daha uygundur. Bu genel bir öneridir.'],
-  ['Kışın halı yıkatılır mı?', 'Evet. İpek Halı Yıkama’da halılar kapalı kurutma odalarında kurutulur ve genellikle 2 günde teslim edilir.'],
+  ['Kışın halı yıkatılır mı?', 'Evet. İpek Halı Yıkama’da halılar kapalı kurutma odalarında kurutulur ve 2 günde teslim edilir.'],
   ['Halıyı yıkamaya vermeden önce ne yapmalıyım?', 'Halının türünü ve varsa leke bilgisini önceden söyleyin, halının ölçüsünü not edin.'],
 ]
 
@@ -31,7 +31,7 @@ function Page() {
     </ArticleSection>
 
     <ArticleSection title="Kışın halı yıkatılır mı?">
-      <p>Evet. İpek Halı Yıkama’da halılar özel kapalı kurutma odalarında kurutulur. Halılar genellikle 2 günde, yoğun dönemlerde 2–3 günde teslim edilir. <a href="/nasil-yikanir">7 aşamalı yıkama sistemimizi</a> inceleyebilirsiniz.</p>
+      <p>Evet. İpek Halı Yıkama’da halılar özel kapalı kurutma odalarında kurutulur. Halılar 2 günde teslim edilir. <a href="/nasil-yikanir">7 aşamalı yıkama sistemimizi</a> inceleyebilirsiniz.</p>
     </ArticleSection>
 
     <ArticleSection title="Yıkatmadan önce yapılacaklar">

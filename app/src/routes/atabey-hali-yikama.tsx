@@ -30,7 +30,7 @@ function Page() {
     </ArticleSection>
 
     <ArticleSection title="Yıkama süreci kısaca">
-      <p>Fabrikaya gelen her halı aynı yedi aşamadan geçer: çırpma, sıcak suyla otomatik yıkama, 3 bar basınçlı durulama, sıkma, kapalı odada kurutma, paketleme ve otomatik poşetleme. Halılar genellikle 2 günde, yoğun dönemde 2–3 günde teslim edilir. <a href="/nasil-yikanir">Aşamaların ayrıntısı</a></p>
+      <p>Fabrikaya gelen her halı aynı yedi aşamadan geçer: çırpma, sıcak suyla otomatik yıkama, 3 bar basınçlı durulama, sıkma, kapalı odada kurutma, paketleme ve otomatik poşetleme. Atabey’den alınan halılar bir sonraki servis gününde, Salı veya Cuma, teslim edilir. <a href="/nasil-yikanir">Aşamaların ayrıntısı</a></p>
     </ArticleSection>
 
     <ArticleSection title="Ücret ve ödeme">

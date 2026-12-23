@@ -49,6 +49,7 @@ function Page() {
           <article className="feature-row"><span className="feature-mark">01</span><div><h3><a href="/atabey-hali-yikama">Atabey halı yıkama</a></h3><p>Salı · Cuma</p></div></article>
           <article className="feature-row"><span className="feature-mark">02</span><div><h3><a href="/egirdir-hali-yikama">Eğirdir halı yıkama</a></h3><p>Salı · Cuma</p></div></article>
           <article className="feature-row"><span className="feature-mark">03</span><div><h3>Ücretsiz alım ve teslimat</h3><p>Belirtilen servis bölgelerinde halı servisi ücretsizdir.</p></div></article>
+          <article className="feature-row"><span className="feature-mark">04</span><div><h3><a href="/koltuk-yikama">Isparta’da yerinde koltuk yıkama</a></h3><p>Koltuk evinizde yıkanır. Adresiniz için randevuyu telefonla teyit edin.</p></div></article>
         </div>
       </div>
     </section>

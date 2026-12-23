@@ -15,8 +15,8 @@ export const HERO_POSTER_WEBP_1440 = '/images/isparta-ipek-hali-yikama-hatti-144
 // The same page inventory supplies metadata, breadcrumbs and the XML sitemap.
 export const PAGES = {
   "/": {
-    "title": "İpek Halı Yıkama | Isparta Halı Yıkama, Ücretsiz Servis",
-    "description": "Isparta’da sıcak suyla halı yıkama. Halınızı kapınızdan alıp 2 günde teslim ediyoruz. Ücretsiz alım ve teslimat, hemen arayın: 0246 242 99 99.",
+    "title": "Isparta Halı Yıkama | İpek Halı Yıkama",
+    "description": "Isparta’da 25 fırçalı sistemde sıcak suyla halı yıkama. Ücretsiz alım, 2 günde teslimat. Hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Ana sayfa"
   },
   "/blog": {
@@ -35,7 +35,7 @@ export const PAGES = {
     "breadcrumb": "Hakkımızda"
   },
   "/hali-yikama": {
-    "title": "Isparta Halı Yıkama | Kapıdan Alım, 2 Günde Teslim – İpek",
+    "title": "Isparta Halı Yıkama | Kapıdan Ücretsiz Alım – İpek",
     "description": "25 fırçalı sistemde sıcak suyla halı yıkama, kapalı odada kurutma. Halınızı kapınızdan alalım, hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Halı yıkama"
   },
@@ -353,7 +353,7 @@ export function createPageHead(path: PagePath) {
 }
 
 // Site içeriği her yayınlandığında güncellenir.
-export const SITEMAP_LASTMOD = '2026-12-08'
+export const SITEMAP_LASTMOD = '2026-12-23'
 
 export function createSitemap(): string {
   const urls = (Object.keys(PAGES) as PagePath[])
