@@ -16,7 +16,7 @@ export const HERO_POSTER_WEBP_1440 = '/images/isparta-ipek-hali-yikama-hatti-144
 export const PAGES = {
   "/": {
     "title": "Isparta Halı Yıkama | İpek Halı Yıkama",
-    "description": "Isparta’da 25 fırçalı sistemde sıcak suyla halı yıkama. Servis bölgelerinde ücretsiz alım ve teslimat. Hemen arayın: 0246 242 99 99.",
+    "description": "Isparta’da 25 fırçalı sistemde sıcak suyla halı yıkama. Ücretsiz alım, 2 günde teslimat. Hemen arayın: 0246 242 99 99.",
     "breadcrumb": "Ana sayfa"
   },
   "/blog": {
@@ -353,7 +353,7 @@ export function createPageHead(path: PagePath) {
 }
 
 // Site içeriği her yayınlandığında güncellenir.
-export const SITEMAP_LASTMOD = '2026-12-22'
+export const SITEMAP_LASTMOD = '2026-12-23'
 
 export function createSitemap(): string {
   const urls = (Object.keys(PAGES) as PagePath[])

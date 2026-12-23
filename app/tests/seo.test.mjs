@@ -87,8 +87,8 @@ test('every public route returns a unique canonical and matching search/social m
     assert.ok(title.includes('İpek') && description.length > 40)
     // Müşteri isteği: arama başlığında ve açıklamasında fiyat yok, Google'da kesilmeyecek uzunluk.
     assert.doesNotMatch(title + ' ' + description, /TL|₺|\b130\b|\b780\b|2\.500/, routePath)
-    // Teslim süresi yoğunluğa göre 2–3 güne çıkabildiği için kesin süre vaadi yazılmaz.
-    assert.doesNotMatch(title + ' ' + description, /2 günde/i, routePath)
+    // Teslim süresi kesin 2 gün (kullanıcı teyidi, 23 Aralık 2026); aralık ifadesi kullanılmaz.
+    assert.doesNotMatch(title + ' ' + description, /2[–-]3 gün/i, routePath)
     assert.ok(title.length <= 60, routePath + " title " + title.length)
     assert.ok(description.length <= 155, routePath + " description " + description.length)
   }
